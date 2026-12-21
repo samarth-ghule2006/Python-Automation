@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated logs
+logs/
+*.log
+
+# Temporary testing data
+test_data/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE configuration
+.vscode/
+.idea/
+
+# macOS system files
+.DS_Store
+
+# Testing cache
+.pytest_cache/
+.coverage	
