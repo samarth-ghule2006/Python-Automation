@@ -1,0 +1,27 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Application logs
+logs/
+*.log
+
+# Temporary manual testing files
+test_data/
+
+# Environment variables
+.env
+
+# IDE configuration
+.vscode/
+.idea/
+
+# macOS generated files
+.DS_Store
+
+# Local reference files
+empty_file_remover_original.py
