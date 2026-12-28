@@ -1,0 +1,8 @@
+# Generated coverage files
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Generated project report
+/11_Testing_Projects/Student_Dataset_Validator/report.json
